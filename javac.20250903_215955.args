@@ -1,0 +1,5 @@
+-d
+target/classes
+-cp
+src/main/java
+src/main/java/com/example/virusproject/SafeZoneFX.java
